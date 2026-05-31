@@ -1,0 +1,43 @@
+[2026-05-28 23:41:34] [INFO ] Register01_Verify_Valid_Register - Starting before suite - initialize extent report
+[2026-05-28 23:41:34] [INFO ] TestListener - onStart
+[2026-05-28 23:41:34] [INFO ] Register01_Verify_Valid_Register - Starting before class - initialize webdriver
+[2026-05-28 23:41:36] [INFO ] Register01_Verify_Valid_Register - Starting before method - create test extent reporttest_value_register
+[2026-05-28 23:41:36] [INFO ] TestListener - onTestStart
+[2026-05-28 23:41:37] [INFO ] Register01_Verify_Valid_Register - Bước 1: Mở trình duyệt và truy cập vào trang Demo1
+[2026-05-28 23:41:37] [INFO ] Register01_Verify_Valid_Register - Bước 2: Click vào link 'Đăng ký' trên thanh điều hướng
+[2026-05-28 23:41:37] [INFO ] TopBarNavigation - Clicking on element with locator: By.linkText: Đăng Ký and timeout: 10seconds
+[2026-05-28 23:41:37] [INFO ] TopBarNavigation - Waiting for element clickable with locator: By.linkText: Đăng Ký and timeout: 10seconds
+[2026-05-28 23:41:38] [INFO ] Register01_Verify_Valid_Register - Bước 3: Nhập thông tin hợp lệ vào form đăng ký
+[2026-05-28 23:41:38] [INFO ] Register01_Verify_Valid_Register - Bước 4: Nhập thông tin hợp lệ vào ô tài khoản
+[2026-05-28 23:41:38] [INFO ] Register01_Verify_Valid_Register - Bước 5: Nhập thông tin hợp lệ vào ô mật khẩu
+[2026-05-28 23:41:38] [INFO ] Register01_Verify_Valid_Register - Buớc 6: Nhập thông tin hợp lệ vào ô nhập lại mật khẩu
+[2026-05-28 23:41:38] [INFO ] Register01_Verify_Valid_Register - Buớc 7: Nhập thông tin hợp lệ vào ô họ tên
+[2026-05-28 23:41:38] [INFO ] Register01_Verify_Valid_Register - Buớc 8: Nhập thông tin hợp lệ vào ô email
+[2026-05-28 23:41:38] [INFO ] Register01_Verify_Valid_Register - Buớc 9: Click vào button 'Đăng ký'
+[2026-05-28 23:41:39] [INFO ] Register01_Verify_Valid_Register - Buớc 10: Kiểm tra message 'Đăng ký thành công' hiển thị
+[2026-05-28 23:41:39] [INFO ] CommonDialog - Getting test from element with locator: By.id: swal2-title and timeout: 10seconds
+[2026-05-28 23:41:39] [INFO ] CommonDialog - Waiting for element visible with locator: By.id: swal2-title and timeout: 10seconds
+[2026-05-28 23:41:39] [INFO ] Register01_Verify_Valid_Register - Buớc 11: Click vào button 'Đóng' trên message dialog
+[2026-05-28 23:41:39] [INFO ] CommonDialog - Clicking on element with locator: By.xpath: //button[text()='Đóng'] and timeout: 10seconds
+[2026-05-28 23:41:39] [INFO ] CommonDialog - Waiting for element clickable with locator: By.xpath: //button[text()='Đóng'] and timeout: 10seconds
+[2026-05-28 23:41:39] [INFO ] Register01_Verify_Valid_Register - Buớc 12: Click vào link 'Đăng nhập' trên thanh điều hướng
+[2026-05-28 23:41:39] [INFO ] TopBarNavigation - Clicking on element with locator: By.linkText: Đăng Nhập and timeout: 10seconds
+[2026-05-28 23:41:39] [INFO ] TopBarNavigation - Waiting for element clickable with locator: By.linkText: Đăng Nhập and timeout: 10seconds
+[2026-05-28 23:41:39] [INFO ] Register01_Verify_Valid_Register - Buớc 13: Nhập thông tin hợp lệ vào ô tài khoản
+[2026-05-28 23:41:39] [INFO ] LoginPage - Inputting text: 16e6b8f5-1aad-4337-ba5b-65496b7f3c7einto element with locator: By.id: taiKhoan and timeout: 10seconds
+[2026-05-28 23:41:39] [INFO ] LoginPage - Waiting for element visible with locator: By.id: taiKhoan and timeout: 10seconds
+[2026-05-28 23:41:40] [INFO ] Register01_Verify_Valid_Register - Buớc 14: Nhập thông tin hợp lệ vào ô mật khẩu
+[2026-05-28 23:41:40] [INFO ] LoginPage - Inputting text: 123456into element with locator: By.id: matKhau and timeout: 10seconds
+[2026-05-28 23:41:40] [INFO ] LoginPage - Waiting for element visible with locator: By.id: matKhau and timeout: 10seconds
+[2026-05-28 23:41:40] [INFO ] Register01_Verify_Valid_Register - Buớc 15: Click vào button 'Đăng nhập'
+[2026-05-28 23:41:40] [INFO ] LoginPage - Clicking on element with locator: By.xpath: //button[.='Đăng nhập'] and timeout: 10seconds
+[2026-05-28 23:41:40] [INFO ] LoginPage - Waiting for element clickable with locator: By.xpath: //button[.='Đăng nhập'] and timeout: 10seconds
+[2026-05-28 23:41:40] [INFO ] Register01_Verify_Valid_Register - Buớc 16: Kiểm tra message 'Đăng nhập thành công' hiển thị
+[2026-05-28 23:41:40] [INFO ] CommonDialog - Getting test from element with locator: By.id: swal2-title and timeout: 10seconds
+[2026-05-28 23:41:40] [INFO ] CommonDialog - Waiting for element visible with locator: By.id: swal2-title and timeout: 10seconds
+[2026-05-28 23:41:40] [INFO ] TestListener - onTestSuccess: test_value_register - PASSED
+[2026-05-28 23:41:40] [INFO ] Register01_Verify_Valid_Register - Starting after method - check test result and capture screenshot if failedtest_value_register
+[2026-05-28 23:41:40] [INFO ] Register01_Verify_Valid_Register - Starting after class - quit webdriver
+[2026-05-28 23:41:41] [INFO ] TestListener - onFinish
+[2026-05-28 23:41:41] [INFO ] Register01_Verify_Valid_Register - Starting after suite - flush extent report
+[2026-05-28 23:41:41] [INFO ] Register01_Verify_Valid_Register - ------Suite finished------
